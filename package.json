@@ -1,0 +1,17 @@
+{
+  "name": "eca-svms",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w @eca/api",
+    "dev:web": "npm run dev -w @eca/web",
+    "build": "npm run build -w @eca/api && npm run build -w @eca/web",
+    "test": "npm run test -w @eca/api",
+    "lint": "npm run lint -w @eca/api && npm run lint -w @eca/web",
+    "bootstrap:admin": "npm run bootstrap:admin -w @eca/api"
+  }
+}
